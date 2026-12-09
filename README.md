@@ -1,9 +1,5 @@
 # TCB — Triple-Constraint, Class-Balanced Framework for Long-Tail Mineral Segmentation
 
-Reference implementation of the **TCB module** described in the manuscript
-*A Triple-Constraint, Class-Balanced Framework for Long-Tail Mineral Segmentation*
-submitted to *Computers & Geosciences*.
-
 TCB is a lightweight plug-in module inserted immediately after a **frozen**
 foundation-segmenter encoder. It injects geological priors at three
 complementary scales and keeps every backbone weight frozen:
@@ -128,7 +124,7 @@ If you use this code, please cite the corresponding manuscript:
 
 > Gao R., Jiang P., Xu G., Wang B., Bian H., Cui X., Mu F.
 > *A Triple-Constraint, Class-Balanced Framework for Long-Tail Mineral
-> Segmentation.* Computers & Geosciences (submitted).
+> Segmentation.
 
 ---
 
